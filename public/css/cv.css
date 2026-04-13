@@ -1,143 +1,193 @@
-/* RESET */
+/* =========================================
+   RESET
+   ========================================= */
 *, ::before, ::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
-html
-{
-    /* min-height: 100%;
-    position: relative; */
-    word-break: none;
+
+html {
+    word-break: normal;
 }
-body
-{
-    /* overflow-x: hidden; */
+
+body {
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
     color: #000;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
-/* HEADER */
-header 
-{
+/* Classe utilitaire pour les labels accessibles masqués visuellement */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* =========================================
+   HEADER
+   ========================================= */
+header {
     background-image: url(../img/ux-design-image-marque-cover-antipodes-agence-web-medical-scaled.jpg);
     background-position: center;
     background-size: cover;
-    color: snow;  
+    color: snow;
     text-align: center;
     position: relative;
     margin-bottom: 5em;
 }
+
 header .opacity {
-    position: absolute; 
+    position: absolute;
     height: 100%;
     width: 100%;
     background-color: black;
-    opacity: 0.7; 
+    opacity: 0.7;
 }
+
 header .opacity-container {
-    position: relative; 
+    position: relative;
 }
+
+/* Nav principale */
 header .opacity-container #menu {
     display: flex;
     justify-content: space-between;
     padding: 1em 0;
     margin-bottom: 2em;
 }
+
 header .opacity-container #menu .logo {
     display: flex;
 }
+
 header .opacity-container #menu .logo li {
     margin: auto 1em;
     list-style-type: none;
 }
+
 header .opacity-container #menu .logo li a {
     text-decoration: none;
     text-transform: uppercase;
     color: snow;
 }
+
 header .opacity-container #menu .links {
     display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
 }
+
 header .opacity-container #menu .links li {
     margin: auto 1em;
     list-style-type: none;
 }
+
 header .opacity-container #menu .links li a {
     color: snow;
     text-decoration: none;
     text-transform: uppercase;
 }
+
 header .opacity-container #menu .links li a:hover {
     color: #c9a46d;
-    text-decoration: none;
-    text-transform: uppercase;
 }
-header .opacity-container div .image-sm {
+
+/* Photo de profil */
+header .opacity-container .profile-picture {
+    margin: 0;
+    display: inline-block;
+}
+
+header .opacity-container .profile-picture .image-sm {
     height: auto;
     width: 10em;
 }
-header .opacity-container  div .rond {
+
+header .opacity-container .profile-picture .rond {
     border-radius: 50%;
 }
-header .opacity-container  div .rond:hover {
+
+header .opacity-container .profile-picture .rond:hover {
     border-radius: 50%;
     opacity: 1;
-	-webkit-animation: flash 2.5s;
-	animation: flash 2.5s;
+    -webkit-animation: flash 2.5s;
+    animation: flash 2.5s;
 }
-header .opacity-container h1 {
+
+/* Titre & sous-titre */
+header .opacity-container h1,
+header .opacity-container > p {
     background-color: transparent;
 }
-header .opacity-container p {
-    background-color: transparent;
-}
+
+/* Boutons */
 header .opacity-container .btn-group {
     padding: 1em;
 }
+
 header .opacity-container .btn-group .btn {
     padding: 0.5em 3em;
     margin: 0 10px;
     border-radius: 0.2em;
     text-decoration: none;
 }
+
 header .opacity-container .btn-group .btn-green {
     background-color: #c9a46d;
     color: snow;
 }
+
+/* Réseaux sociaux */
 header .opacity-container #social {
     background-color: transparent;
 }
+
 header .opacity-container #social ul {
     position: relative;
     top: 2em;
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    padding-bottom: 1em;
+    list-style: none;
 }
+
 header .opacity-container #social ul li {
-    margin: auto 0.5em;
     padding: 1em 0.9em;
-    /* background-color: grey; */
     border-radius: 50%;
     list-style-type: none;
-    
     background-color: #c9a46d;
 }
+
 header .opacity-container #social ul li a {
     color: snow;
 }
+
 header .opacity-container #social ul li a i {
     font-size: 1.5em;
 }
 
-/* MAIN */
-main h2 {
+/* =========================================
+   MAIN — Titres de section
+   ========================================= */
+main .section-title,
+main > h2 {
     text-align: center;
+    padding: 0 1em;
 }
 
-/* ABOUT */
+/* =========================================
+   SECTION À PROPOS
+   ========================================= */
 main #about {
     display: flex;
     justify-content: space-around;
@@ -145,35 +195,45 @@ main #about {
     margin: 1em 7.5em 7.5em 7.5em;
     padding: 1em;
 }
+
 main #about article {
     width: 50%;
     margin: 0 5px;
 }
+
 main #about article:nth-child(1) {
     background-color: #c9a46d;
     padding: 0 15px;
 }
+
 main #about article:nth-child(1) p a {
     color: snow;
 }
+
 main #about article:nth-child(2) {
     background-color: lightgrey;
     padding: 0 15px;
 }
-main #about article ol {
+
+main #about article ul {
     list-style: none;
     padding: 0;
 }
-main #about article ol li {
+
+main #about article ul li {
     display: flex;
+    flex-wrap: wrap;
 }
-main #about article ol li span {
+
+main #about article ul li span {
     font-weight: bold;
     text-align: center;
     margin: 0 5px;
 }
 
-/* SKILLS */
+/* =========================================
+   SECTION SKILLS
+   ========================================= */
 main #skills {
     display: flex;
     justify-content: space-around;
@@ -182,22 +242,26 @@ main #skills {
     padding: 1em;
     background-color: snow;
 }
+
 main #skills article {
     width: 80%;
     margin: 0 1em 1em 1em;
 }
+
 main #skills article p {
     display: flex;
     justify-content: space-between;
     margin: 0.8em;
     color: #c9a46d;
 }
+
 main #skills article .progress-bar {
     height: 6px;
     padding: 0;
     background-color: lightgrey;
     border-radius: 0.1em;
 }
+
 main #skills article .progress-bar div {
     height: inherit;
     background-color: #c9a46d;
@@ -205,24 +269,28 @@ main #skills article .progress-bar div {
     border-bottom-right-radius: 0.3em;
 }
 
-/* EXPERIENCES */
+/* =========================================
+   SECTION EXPÉRIENCES
+   ========================================= */
 main #experience {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    padding: 0;
     margin: 1em 7.5em 7.5em 7.5em;
     padding: 1em;
     background-color: white;
-}  
+}
+
 main #experience article {
     box-shadow: 1px 1px 20px rgb(144, 144, 144);
     display: flex;
     margin: 1em auto;
     padding: 0;
     border-radius: 0.3em;
+    width: 100%;
     max-width: 1440px;
 }
+
 main #experience article .bg-color {
     background-color: #c9a46d;
     width: 50%;
@@ -230,35 +298,44 @@ main #experience article .bg-color {
     text-align: center;
     border-top-left-radius: 0.3em;
     border-bottom-left-radius: 0.3em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
+
 main #experience article .bg-color h3 {
     font-size: 2rem;
 }
-main #experience article div {
+
+main #experience article > div {
     display: flex;
     flex-direction: column;
     justify-content: center;
     padding: 0.5em;
 }
 
-/* FORMATION */
+/* =========================================
+   SECTION FORMATIONS
+   ========================================= */
 main #formation {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    padding: 0;
     margin: 1em 7.5em 7.5em 7.5em;
     padding: 1em;
     background-color: white;
 }
+
 main #formation article {
     box-shadow: 1px 1px 20px rgb(144, 144, 144);
     display: flex;
     margin: 1em auto;
     padding: 0;
     border-radius: 0.3em;
+    width: 100%;
     max-width: 1440px;
 }
+
 main #formation article .bg-color {
     background-color: #c9a46d;
     width: 50%;
@@ -267,53 +344,71 @@ main #formation article .bg-color {
     text-align: center;
     border-top-left-radius: 0.3em;
     border-bottom-left-radius: 0.3em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
+
 main #formation article .bg-color h3 {
     font-size: 2rem;
 }
-main #formation article div {
+
+main #formation article > div {
     display: flex;
     flex-direction: column;
     justify-content: center;
     padding: 0.5em;
 }
 
-/* Portfolio */
+/* =========================================
+   SECTION PORTFOLIO
+   ========================================= */
 main #portfolio {
     display: flex;
     justify-content: space-around;
+    flex-wrap: wrap;
     margin: 1em 7.5em 7.5em 7.5em;
     padding: 1em;
     background-color: white;
 }
-main #portfolio div {
+
+main #portfolio > div {
     display: flex;
     flex-direction: column;
     justify-content: center;
     max-width: 1200px;
-    margin: 0px 5px;
-}
-main #portfolio div figure {
-    width: 100%;
-    height: 100%;
-}
-main #portfolio div figure img {
-    width: 400px;
-    margin: 1em auto;
-    box-shadow: 0 0 30px lightgrey;
-}
-main #portfolio div figure .effect-1 {
-    -webkit-filter: blur(3px);
-	filter: blur(3px);
-	-webkit-transition: .3s ease-in-out;
-	transition: .3s ease-in-out;
-}
-main #portfolio div figure .effect-1:hover{
-	-webkit-filter: blur(0);
-	filter: blur(0);
+    margin: 0 5px;
 }
 
-/* CONTACT */
+main #portfolio figure {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+main #portfolio figure img {
+    width: 400px;
+    max-width: 100%;
+    margin: 1em auto;
+    display: block;
+    box-shadow: 0 0 30px lightgrey;
+}
+
+main #portfolio figure .effect-1 {
+    -webkit-filter: blur(3px);
+    filter: blur(3px);
+    -webkit-transition: .3s ease-in-out;
+    transition: .3s ease-in-out;
+}
+
+main #portfolio figure .effect-1:hover {
+    -webkit-filter: blur(0);
+    filter: blur(0);
+}
+
+/* =========================================
+   SECTION CONTACT
+   ========================================= */
 main #contact {
     padding: 0;
     margin: 0 auto;
@@ -323,33 +418,44 @@ main #contact {
     max-width: 1200px;
     text-align: center;
 }
-main #contact .title {
+
+main #contact header.title {
     width: 100%;
+    background-color: transparent;
+    color: inherit;
+    text-align: inherit;
+    position: static;
+    margin-bottom: 0;
 }
+
 main #contact form {
     display: flex;
     flex-direction: column;
     justify-content: center;
     width: 100%;
 }
+
 main #contact form .form-input {
     display: flex;
     flex-direction: column;
 }
+
 main #contact form .form-input input,
 main #contact form textarea {
     width: 60%;
     margin: 5px auto;
     background-color: snow;
     border: 1px solid transparent;
+    padding: 0.4em;
 }
+
 main #contact form .form-input input:focus,
 main #contact form textarea:focus {
     width: 60%;
     margin: 5px auto;
-    outline: blue;
-    border-color: 1px solid violet;
+    outline: 2px solid blue;
 }
+
 main #contact form button {
     height: 30px;
     width: 200px;
@@ -358,106 +464,265 @@ main #contact form button {
     font-weight: bold;
     border: 1px solid snow;
     background-color: snow;
+    cursor: pointer;
 }
+
 main #contact form button:hover {
     background-color: rgb(144, 144, 144);
     border: 1px solid rgb(144, 144, 144);
 }
 
-/* FOOTER */
+/* =========================================
+   FOOTER
+   ========================================= */
 footer {
     background-color: transparent;
 }
+
 footer p {
     text-align: center;
+    padding: 1em;
 }
 
+/* =========================================
+   ANIMATION
+   ========================================= */
 @-webkit-keyframes flash {
-	0% {
-		opacity: .4;
-	}
-	100% {
-		opacity: 1;
-	}
+    0%   { opacity: .4; }
+    100% { opacity: 1; }
 }
 @keyframes flash {
-	0% {
-		opacity: .4;
-	}
-	100% {
-		opacity: 1;
-	}
+    0%   { opacity: .4; }
+    100% { opacity: 1; }
 }
 
-@media screen and (max-width:800px) {
-    main #portfolio div figure img {
-        max-width: 100%;
-    }
-}
+/* =========================================
+   RESPONSIVE — ≤ 960px (tablette)
+   ========================================= */
 @media screen and (max-width: 960px) {
-    header .opacity-container #menu .logo {
-        justify-content: center;
-    }
-    header .opacity-container div  .image-sm {
-        width: 8.5em;
-    }
-    header .opacity-container .btn-group {
-        display: flex;
-        flex-direction: column;
-    }
-    header .opacity-container .btn-group .btn {
-        margin: 5px auto;
-    }
+
     header .opacity-container #menu {
         flex-direction: column;
         padding: 0;
         margin-bottom: 0.2em;
     }
+
+    header .opacity-container #menu .logo {
+        justify-content: center;
+    }
+
     header .opacity-container #menu .links {
         flex-direction: column;
+        align-items: center;
     }
+
     header .opacity-container #menu .links li {
         margin: 0.25em auto;
     }
+
+    header .opacity-container .profile-picture .image-sm {
+        width: 8.5em;
+    }
+
+    header .opacity-container .btn-group {
+        display: flex;
+        flex-direction: column;
+    }
+
+    header .opacity-container .btn-group .btn {
+        margin: 5px auto;
+    }
+
     main #about,
-    main #skills, 
+    main #skills,
     main #portfolio,
     main #experience,
     main #formation {
-        margin: 0;
-        padding: 1em;
         margin: 1em auto;
+        padding: 1em;
         background-color: snow;
-        
         flex-direction: column;
         text-align: center;
     }
+
     main #about article {
         width: auto;
     }
-    main #experience article, 
+
+    main #experience article,
     main #formation article {
         flex-direction: row;
     }
-    main #experience article .bg-color, 
+
+    main #experience article .bg-color,
     main #formation article .bg-color {
         min-width: 100px;
+        width: auto;
         border-bottom-left-radius: 0;
         border-top-right-radius: 0.3em;
     }
+
     main #contact {
         max-width: 100%;
     }
+
     main #contact form .form-input input,
     main #contact form textarea {
         width: 90%;
-        margin: 5px auto;
     }
+
     main #contact form .form-input input:focus,
     main #contact form textarea:focus {
         width: 90%;
-        margin: 5px auto;
-        outline: blue;
-        border-color: 1px solid violet;
+    }
+}
+
+/* =========================================
+   RESPONSIVE — ≤ 600px (mobile moyen)
+   ========================================= */
+@media screen and (max-width: 600px) {
+
+    main #about {
+        flex-direction: column;
+    }
+
+    main #about article {
+        width: 100%;
+        margin: 0.5em 0;
+    }
+
+    main #skills {
+        flex-direction: column;
+    }
+
+    main #skills article {
+        width: 100%;
+        margin: 0;
+    }
+
+    main #experience article,
+    main #formation article {
+        flex-direction: column;
+    }
+
+    main #experience article .bg-color,
+    main #formation article .bg-color {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 0.3em 0.3em 0 0;
+    }
+
+    main #portfolio {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main #portfolio > div {
+        width: 100%;
+        margin: 0;
+    }
+
+    main #portfolio figure img {
+        width: 100%;
+    }
+
+    main #experience article .bg-color h3,
+    main #formation article .bg-color h3 {
+        font-size: 1.4rem;
+    }
+}
+
+/* =========================================
+   RESPONSIVE — ≤ 400px (petits mobiles)
+   ========================================= */
+@media screen and (max-width: 400px) {
+
+    header .opacity-container .profile-picture .image-sm {
+        width: 7em;
+    }
+
+    header .opacity-container h1 {
+        font-size: 1.4rem;
+    }
+
+    header .opacity-container > p {
+        font-size: 0.85rem;
+        padding: 0 0.5em;
+    }
+
+    header .opacity-container .btn-group .btn {
+        padding: 0.5em 1.5em;
+        font-size: 0.85rem;
+    }
+
+    main #experience article .bg-color h3,
+    main #formation article .bg-color h3 {
+        font-size: 1.1rem;
+    }
+
+    main #contact form .form-input input,
+    main #contact form textarea {
+        width: 95%;
+    }
+
+    footer p {
+        font-size: 0.8rem;
+    }
+}
+
+/* =========================================
+   RESPONSIVE — ≤ 320px (très petits écrans)
+   ========================================= */
+@media screen and (max-width: 320px) {
+
+    header .opacity-container .profile-picture .image-sm {
+        width: 5.5em;
+    }
+
+    header .opacity-container h1 {
+        font-size: 1.1rem;
+    }
+
+    header .opacity-container > p {
+        font-size: 0.75rem;
+    }
+
+    header .opacity-container #menu .links li a {
+        font-size: 0.8rem;
+    }
+
+    header .opacity-container .btn-group .btn {
+        padding: 0.4em 1em;
+        font-size: 0.8rem;
+        width: 90%;
+        text-align: center;
+    }
+
+    header .opacity-container #social ul li {
+        padding: 0.7em 0.65em;
+    }
+
+    header .opacity-container #social ul li a i {
+        font-size: 1rem;
+    }
+
+    main .section-title,
+    main > h2 {
+        font-size: 1.1rem;
+    }
+
+    main #experience article .bg-color h3,
+    main #formation article .bg-color h3 {
+        font-size: 0.95rem;
+    }
+
+    main #contact form button {
+        width: 90%;
+    }
+
+    main #contact form .form-input input,
+    main #contact form textarea {
+        width: 98%;
+        font-size: 0.85rem;
     }
 }

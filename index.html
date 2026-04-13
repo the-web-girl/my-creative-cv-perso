@@ -2,86 +2,66 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width-device-width, initial-scale=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="description" content="Jeanne S. Dev portfolio, intégratrice web située dans les Hauts-de-France, France">
-    <!-- -->
-    <title>Jeanne S. Dev - CV Creative</title>
-    <!--  -->
+    <title>Jeanne S. Dev - CV Créatif</title>
     <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
-
     <link rel="stylesheet" href="public/css/bootstrap.css">
-    <!-- <link rel="stylesheet" href="public/css/all.min.css"> -->
     <link rel="stylesheet" href="public/css/cv.css">
 </head>
 
 <body>
     <!-- START HEADER -->
     <header>
-        <!-- HEADER OPACITY -->
-        <div class="opacity"></div>
+        <div class="opacity" aria-hidden="true"></div>
 
         <div class="opacity-container">
-            <!-- Menu -->
-            <nav id="menu">
-                <!-- Logo -->
+            <!-- Navigation principale -->
+            <nav id="menu" aria-label="Navigation principale">
                 <ul class="logo">
-                    <li>
-                        <a href="#">creative CV</a>
-                    </li>
+                    <li><a href="#">Creative CV</a></li>
                 </ul>
-                <!-- Liens -->
                 <ul class="links">
-                    <li>
-                        <a href="#about">A propos</a>
-                    </li>
-                    <li>
-                        <a href="#skills">Skills</a>
-                    </li>
-                    <li>
-                        <a href="#portfolio">Portfolio</a>
-                    </li>
-                    <li>
-                        <a href="#experience">Experiences</a>
-                    </li>
-                    <li>
-                        <a href="#formation">Formations</a>
-                    </li>
-                    <li>
-                        <a href="#contact">Contact</a>
-                    </li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#experience">Expériences</a></li>
+                    <li><a href="#formation">Formations</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
-            <!-- Image -->
-            <div>
-                <img class="image-sm rond" src="./public/img/4cb64.jpg">
-            </div>
 
-            <!-- Texte -->
+            <!-- Photo de profil -->
+            <figure class="profile-picture">
+                <img class="image-sm rond" src="./public/img/4cb64.jpg" alt="Photo de profil de Jeanne S. Dev">
+            </figure>
+
+            <!-- Titre -->
             <h1>Jeanne S. Dev</h1>
             <p>Web Designer, Intégratrice Web, Développeuse Web</p>
 
-            <!-- Boutons -->
+            <!-- Boutons d'action -->
             <div class="btn-group">
                 <a class="btn btn-green" href="#contact">Lisez-moi</a>
-                <a class="btn btn-green" href="#">Téléchargez-moi</a>    
+                <a class="btn btn-green" href="#">Téléchargez-moi</a>
             </div>
 
-            <!-- Liens Socials -->
-            <nav id="social">
+            <!-- Réseaux sociaux -->
+            <nav id="social" aria-label="Réseaux sociaux">
                 <ul>
                     <li>
-                        <a href="#">
-                            <i class="fa-fw fab fa-facebook-f"></i>
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-fw fab fa-facebook-f" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li>
-                        <a href="#">
-                            <i class="fa-fw fab fa-linkedin-in"></i>
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="fa-fw fab fa-linkedin-in" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li>
-                        <a href="#">
-                            <i class="fa-fw fab fa-twitter"></i>
+                        <a href="#" aria-label="Twitter">
+                            <i class="fa-fw fab fa-twitter" aria-hidden="true"></i>
                         </a>
                     </li>
                 </ul>
@@ -89,12 +69,14 @@
         </div>
     </header>
     <!-- END HEADER -->
+
     <!-- START MAIN -->
     <main>
-        <!-- SECTION ABOUT -->
-        <section id="about">
+
+        <!-- SECTION À PROPOS -->
+        <section id="about" aria-labelledby="about-title">
             <article>
-                <h2>A propos</h2>
+                <h2 id="about-title">À propos</h2>
                 <p>
                     Lorem ipsum dolor sit amet consectetur adipisicing elit. 
                     Nihil cupiditate sapiente architecto ipsam, quos ea harum accusamus debitis consectetur, 
@@ -109,85 +91,58 @@
 
             <article>
                 <h2>Informations</h2>
-                <ol>
-                    <li>
-                        <span>Age :</span> 35
-                    </li>
-                    <li>
-                        <span>Email :</span> mail@mail.com
-                    </li>
-                    <li>
-                        <span>Phone :</span> +33 6 123 456 7
-                    </li>
-                    <li>
-                        <span>Adress :</span> 59000 LILLE
-                    </li>
-                    <li>
-                        <span>Language :</span> Français +++ / Anglais +
-                    </li>
-                </ol>
+                <ul>
+                    <li><span>Âge :</span> 35</li>
+                    <li><span>Email :</span> mail@mail.com</li>
+                    <li><span>Téléphone :</span> +33 6 123 456 7</li>
+                    <li><span>Adresse :</span> 59000 LILLE</li>
+                    <li><span>Langues :</span> Français +++ / Anglais +</li>
+                </ul>
             </article>
         </section>
+
         <!-- SECTION SKILLS -->
-        <h2>Mes Skills</h2>
-        <section id="skills">
+        <h2 class="section-title">Mes Skills</h2>
+        <section id="skills" aria-labelledby="skills-title">
             <article>
-                <p>
-                    <span>HTML</span>
-                    <span>80%</span>
-                </p>                
-                <div class="progress-bar">
+                <p><span>HTML</span><span>80%</span></p>
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="HTML 80%">
                     <div style="width: 80%"></div>
                 </div>
-                <p>
-                    <span>JAVASCRIPT</span>
-                    <span>60%</span>
-                </p>
-                <div class="progress-bar">
+                <p><span>JAVASCRIPT</span><span>60%</span></p>
+                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript 60%">
                     <div style="width: 60%"></div>
                 </div>
-                <p>
-                    <span>BOOTSTRAP</span>
-                    <span>75%</span>
-                </p>
-                <div class="progress-bar">
+                <p><span>BOOTSTRAP</span><span>75%</span></p>
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Bootstrap 75%">
                     <div style="width: 75%"></div>
                 </div>
             </article>
 
             <article>
-                <p>
-                    <span>CSS</span>
-                    <span>75%</span>
-                </p>
-                <div class="progress-bar">
+                <p><span>CSS</span><span>75%</span></p>
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="CSS 75%">
                     <div style="width: 75%"></div>
                 </div>
-                <p>
-                    <span>SASS</span>
-                    <span>60%</span>
-                </p>
-                <div class="progress-bar">
+                <p><span>SASS</span><span>60%</span></p>
+                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" aria-label="SASS 60%">
                     <div style="width: 60%"></div>
                 </div>
-                <p>
-                    <span>PHOTOSHOP</span>
-                    <span>70%</span>
-                </p>
-                <div class="progress-bar">
+                <p><span>PHOTOSHOP</span><span>70%</span></p>
+                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Photoshop 70%">
                     <div style="width: 70%"></div>
-                </div>    
+                </div>
             </article>
         </section>
 
-        <!-- Section EXPERIENCE -->
-        <h2>Mes Expériences</h2>
-        <section id="experience">
-           
+        <!-- SECTION EXPÉRIENCES -->
+        <h2 class="section-title">Mes Expériences</h2>
+        <section id="experience" aria-labelledby="experience-title">
+
             <article>
                 <div class="bg-color">
                     <h3>Web Force 3</h3>
-                    <p>Dec 2019 - Avr 2020</p>
+                    <p><time datetime="2019-12">Déc 2019</time> - <time datetime="2020-04">Avr 2020</time></p>
                 </div>
                 <div>
                     <h3>Développeur Web Stagiaire</h3>
@@ -197,25 +152,25 @@
                     </p>
                 </div>
             </article>
-            
+
             <article>
                 <div class="bg-color">
                     <h3>Burger King</h3>
-                    <p>Nov 2018 - Août 2019</p>
+                    <p><time datetime="2018-11">Nov 2018</time> - <time datetime="2019-08">Août 2019</time></p>
                 </div>
                 <div>
-                    <h3>Equipier Polyvalent</h3>
+                    <h3>Équipier Polyvalent</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore odio nemo praesentium, 
                         doloribus rem, deserunt, ducimus voluptates qui ipsum ipsa veniam doloremque placeat porro 
                         laudantium ipsam repellendus facilis labore aliquid?
                     </p>
                 </div>
             </article>
-            
+
             <article>
                 <div class="bg-color">
                     <h3>Association Bulle Rose</h3>
-                    <p>Juil 2011 - Actuellement</p>
+                    <p><time datetime="2011-07">Juil 2011</time> - Actuellement</p>
                 </div>
                 <div>
                     <h3>Bénévole</h3>
@@ -225,15 +180,16 @@
                     </p>
                 </div>
             </article>
+
         </section>
-        
-        <!-- Section FORMATION -->
-        <h2>Mes Formations</h2>
-        <section id="formation">
+
+        <!-- SECTION FORMATIONS -->
+        <h2 class="section-title">Mes Formations</h2>
+        <section id="formation" aria-labelledby="formation-title">
+
             <article>
-                
                 <div>
-                    <h3>DEV WEB/WEB MOBILE</h3>
+                    <h3>DEV WEB / WEB MOBILE</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore odio nemo praesentium, 
                         doloribus rem, deserunt, ducimus voluptates qui ipsum ipsa veniam doloremque placeat porro 
                         laudantium ipsam repellendus facilis labore aliquid?
@@ -241,11 +197,11 @@
                 </div>
                 <div class="bg-color">
                     <h3>WEB FORCE 3</h3>
-                    <p>Dec 2019 - Avr 2020</p>
+                    <p><time datetime="2019-12">Déc 2019</time> - <time datetime="2020-04">Avr 2020</time></p>
                 </div>
             </article>
+
             <article>
-                
                 <div>
                     <h3>Atelier découverte du numérique</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore odio nemo praesentium, doloribus rem, 
@@ -254,14 +210,14 @@
                     </p>
                 </div>
                 <div class="bg-color">
-                    <h3>Institut Nicolas Barre</h3>
-                    <p>Oct 2018</p>
+                    <h3>Institut Nicolas Barré</h3>
+                    <p><time datetime="2018-10">Oct 2018</time></p>
                 </div>
             </article>
+
             <article>
-                
                 <div>
-                    <h3>Titre Pro Niv BEP/CAP </h3>
+                    <h3>Titre Pro Niv BEP/CAP</h3>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore odio nemo praesentium, doloribus rem, 
                         deserunt, ducimus voluptates qui ipsum ipsa veniam doloremque placeat porro laudantium 
                         ipsam repellendus facilis labore aliquid?
@@ -269,63 +225,94 @@
                 </div>
                 <div class="bg-color">
                     <h3>Instep</h3>
-                    <p>Juil 2016 - Nov 2016</p>
+                    <p><time datetime="2016-07">Juil 2016</time> - <time datetime="2016-11">Nov 2016</time></p>
                 </div>
             </article>
-            
-        </section>
-        <!-- Section PORTFOLIO -->
-        <h2>Mon Portfolio</h2>
-        <section id="portfolio">
-            <div>
-                <figure>
-                    <img class="effect-1" src="./public/img/pexels-tranmautritam-326501.jpg" alt="projet 1">
-                </figure>
-                <figure>
-                    <img class="effect-1" src="./public/img/pexels-vlada-karpovich-4050315.jpg" alt="projet 2">
-                </figure>
-            </div>
 
-            <div>
-                <figure>
-                    <img class="effect-1" src="./public/img/w01.jpg" alt="projet 3">
-                </figure>
-                <figure>
-                    <img class="effect-1" src="./public/img/w02.jpg" alt="projet 4">
-                </figure>
-            </div>
         </section>
 
-        <!-- CONTACT -->
-        <section id="contact">
-            <div class="title">
-                <h3>Contact Form</h3>
+        <!-- SECTION PORTFOLIO -->
+        <h2 class="section-title">Mon Portfolio</h2>
+        <section id="portfolio" aria-labelledby="portfolio-title">
+            <div>
+                <figure>
+                    <img class="effect-1" src="./public/img/pexels-tranmautritam-326501.jpg" alt="Projet 1 - aperçu maquette">
+                </figure>
+                <figure>
+                    <img class="effect-1" src="./public/img/pexels-vlada-karpovich-4050315.jpg" alt="Projet 2 - aperçu maquette">
+                </figure>
             </div>
-            <form action="">
+            <div>
+                <figure>
+                    <img class="effect-1" src="./public/img/w01.jpg" alt="Projet 3 - aperçu maquette">
+                </figure>
+                <figure>
+                    <img class="effect-1" src="./public/img/w02.jpg" alt="Projet 4 - aperçu maquette">
+                </figure>
+            </div>
+        </section>
+
+        <!-- SECTION CONTACT -->
+        <section id="contact" aria-labelledby="contact-title">
+            <header class="title">
+                <h2 id="contact-title">Contact</h2>
+            </header>
+            <form action="" novalidate>
                 <div class="form-input">
-                    <input type="text" placeholder="Name & LastName" required onBlur="resetBorderColor(this)" onClick="borderColor(this)">
-                    <input type="email" placeholder="Email" required onBlur="resetBorderColor(this)" onClick="borderColor(this)">
+                    <label for="name" class="sr-only">Nom et Prénom</label>
+                    <input
+                        id="name"
+                        type="text"
+                        name="name"
+                        placeholder="Nom &amp; Prénom"
+                        required
+                        autocomplete="name"
+                        onblur="resetBorderColor(this)"
+                        onclick="borderColor(this)"
+                    >
+                    <label for="email" class="sr-only">Email</label>
+                    <input
+                        id="email"
+                        type="email"
+                        name="email"
+                        placeholder="Email"
+                        required
+                        autocomplete="email"
+                        onblur="resetBorderColor(this)"
+                        onclick="borderColor(this)"
+                    >
                 </div>
-                <textarea type="text" placeholder="Your Comment" required cols="30" rows="10" onBlur="resetBorderColor(this)" onClick="borderColor(this)"></textarea>
-                <button type="submit">Send</button>
+                <label for="message" class="sr-only">Votre message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Votre message"
+                    required
+                    cols="30"
+                    rows="10"
+                    onblur="resetBorderColor(this)"
+                    onclick="borderColor(this)"
+                ></textarea>
+                <button type="submit">Envoyer</button>
             </form>
         </section>
 
     </main>
+    <!-- END MAIN -->
+
     <!-- FOOTER -->
     <footer>
-        <p> © all right reserved - Jeanne S. Dev - 2020</p>
+        <p><small>© Tous droits réservés — Jeanne S. Dev — 2020</small></p>
     </footer>
-    <!-- SCRIPT -->
-    <script>
-    function borderColor(input) {
-        input.setAttribute('style', 'border:2px solid darkblue;');
-    }
-    function resetBorderColor(input) {
-        input.setAttribute('style', 'border:;');   
-    }
 
+    <!-- SCRIPTS -->
+    <script>
+        function borderColor(input) {
+            input.setAttribute('style', 'border:2px solid darkblue;');
+        }
+        function resetBorderColor(input) {
+            input.setAttribute('style', 'border:;');
+        }
     </script>
 </body>
-
 </html>
